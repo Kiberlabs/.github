@@ -36,7 +36,7 @@
 
 - **Typed Python 3.11+ & Pydantic v2:** Strict boundary validation (SSRF, path traversal, FTS5/SQL injection, webhook replay prevention, and Constant-Time Static `X-API-Key` auth via `hmac.compare_digest`).
 - **Concurrent Persistence (`SQLite WAL` / PostgreSQL):** Configured with `PRAGMA journal_mode=WAL` and `busy_timeout=5000`, empirically verified in a 50-thread SQLite WAL contention stress test with `0` `SQLITE_BUSY` crashes under heavy writer serialization.
-- **Automated Verification (`866+` pytest tests across 10 MIT repos + `165/165` Red-Team):** Every deliverable ships with reproducible tests across Python 3.11 and 3.12 in GitHub Actions CI, plus 165 adversarial Red-Team security payloads blocked with `0` bypasses.
+- **Automated Verification (`953+` pytest tests across 10 MIT repos + `165/165` Red-Team):** Every deliverable ships with reproducible tests across Python 3.11 and 3.12 in GitHub Actions CI, plus 165 adversarial Red-Team security payloads blocked with `0` bypasses.
 - **100% Client IP Ownership & GDPR-Ready Isolation:** Zero-AI-training commitment, Senior Tech Lead QA sign-off, and clean operator handoff ([Read Trust Center & Public ADRs](https://kiberlabs.github.io/trust.html)).
 
 ---
